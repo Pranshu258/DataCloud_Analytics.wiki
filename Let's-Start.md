@@ -1,5 +1,3 @@
-# DataCloud Analytics: AaaS - Wiki
-
 ### Install Django
 `sudo apt update`
 `sudo apt install python-django`
